@@ -1,5 +1,10 @@
 <template>
-  <h1>v-model</h1>
+  <MyPage>
+    <AppMain></AppMain>
+  </MyPage>
 </template>
 
-<script setup></script>
+<script setup>
+import MyPage from './MyPage.vue'
+import AppMain from './AppMain.vue'
+</script>
